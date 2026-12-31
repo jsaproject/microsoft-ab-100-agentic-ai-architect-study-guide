@@ -160,7 +160,7 @@ An autonomous agent is built to perceive its environment, reason about it, and t
 
 - **Full online study guide & flashcards:** [AB-100 Study Guide on PassIT](https://passitstudy.com/en/guides/msft_ab_100/)
 - **5 more explained exam questions:** [AB-100 Free Exam Questions](https://passitstudy.com/en/certifications/msft_ab_100/practice/)
-- **Free 20-question timed mock (no sign-up):** [Start free AB-100 mock exam](https://passitstudy.com/en/demo/msft_ab_100/#demo)
+- **Free 20-question timed mock (no sign-up):** [Start free AB-100 practice exam](https://passitstudy.com/en/exam/msft_ab_100/)
 - **Complete bank (474 explained questions, 120 flashcards, 43 cheat-sheet cards, 3 guide chapters, €2.99 one-time, no subscription):** [AB-100 Certification Pack](https://passitstudy.com/en/certifications/msft_ab_100/)
 
 ## Disclaimer
